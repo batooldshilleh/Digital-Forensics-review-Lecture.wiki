@@ -253,9 +253,26 @@ This step involves applying a variety of basic and advanced Linux commands, incl
     ![df](https://github.com/user-attachments/assets/e2fd87f6-1cc5-46b8-8312-ae6d32f081d7)
 
 6. **Creating and Editing Files**:
-  
+   * create c file use nano  and touch
+   ![c](https://github.com/user-attachments/assets/1ea48be1-6578-4bc2-b057-1280682ac8d0)
+   * create python file use touch 
+   ![py](https://github.com/user-attachments/assets/79da5c9e-c761-4d57-80d9-c26094061c58)
 
 7. **Compiling and Running Programs**:
+  * gcc:
+   ```bash
+   gcc file.c -o outputfilr 
+   ```
+   aftar that 
+   ```bash
+   ./outputfilr
+   ```
+  ![gcc](https://github.com/user-attachments/assets/30fc05e1-d583-4d79-b4d4-564c80f798be)
+  * python:
+   ```bash
+   python file.py 
+   ```
+  ![python](https://github.com/user-attachments/assets/b11a00c1-b8bf-421d-88ac-09ea68bb7180)
 
 ***
 ### References
