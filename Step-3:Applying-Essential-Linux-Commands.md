@@ -183,8 +183,9 @@ This step involves applying a variety of basic and advanced Linux commands, incl
   **Compression tar**
 
     ```bash
-     tar czf file.tar file_name
+     tar cjf file.tar file_name
     ```
+
  * czf are options for the command.
 
    * c tells tar to create a new archive.
@@ -196,8 +197,9 @@ This step involves applying a variety of basic and advanced Linux commands, incl
  **Extraction tar**
 
     ```bash
-     tar xzf file.tar 
+     tar xjf file.tar
     ```
+
 * xzf are options for the command:
 
     * x tells tar to extract the contents of the archive.
