@@ -141,7 +141,8 @@ This step involves applying a variety of basic and advanced Linux commands, incl
    ![rm -r](https://github.com/user-attachments/assets/4cf3b513-7af4-4c0c-8547-c13da505f095)
 
 2. **Editing Files with `nano`**:
-   ![nano command](path-to-your-image)
+   ![nano command](https://github.com/user-attachments/assets/97e111b0-4841-41d1-a718-bc2dfceb4640)
+   ![nano](https://github.com/user-attachments/assets/190cbd21-5da5-4849-8d92-fd74025f59bb)
 
 3. **Compiling Programs with `gcc`**:
    ![gcc compilation](path-to-your-image)
