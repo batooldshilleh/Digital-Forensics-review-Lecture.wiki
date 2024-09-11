@@ -230,13 +230,33 @@ This step involves applying a variety of basic and advanced Linux commands, incl
     * f indicates that the next part (file.tar) is the name of the archive file to extract.
     ![tar Extraction](https://github.com/user-attachments/assets/6fd1da93-f3c4-4354-bcc1-8ef55275a7af)
 
+5. **System Information**
 
-3. **Compiling Programs with `gcc`**:
-   ![gcc compilation](path-to-your-image)
+    ```bash
+     uname -a
+    ```
+    ![uname](https://github.com/user-attachments/assets/aeff9a85-4064-4f55-8365-e1a33eb8b6f4)
+
+    ```bash
+     lsblk
+    ```
+    ![lsblk](https://github.com/user-attachments/assets/fd333328-4c19-4a11-ba1e-608b94a289a4)
+
+    ```bash
+     sudo fdisk -l
+    ```
+    ![fdisk](https://github.com/user-attachments/assets/df636e4f-1127-42d6-ade5-2648bab6c1eb)
+
+    ```bash
+     df -h
+    ```
+    ![df](https://github.com/user-attachments/assets/e2fd87f6-1cc5-46b8-8312-ae6d32f081d7)
+
+6. **Creating and Editing Files**:
   
 
-4. **Running Python Scripts (`python3`)**:
-   ![python3 command](path-to-your-image)
+7. **Compiling and Running Programs**:
+
 ***
 ### References
 
