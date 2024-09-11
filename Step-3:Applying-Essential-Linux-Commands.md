@@ -141,11 +141,51 @@ This step involves applying a variety of basic and advanced Linux commands, incl
    ![rm -r](https://github.com/user-attachments/assets/4cf3b513-7af4-4c0c-8547-c13da505f095)
 
 2. **Editing Files with `nano`**:
+
+   ```bash
+    nano file_name
+   ```
    ![nano command](https://github.com/user-attachments/assets/97e111b0-4841-41d1-a718-bc2dfceb4640)
    ![nano](https://github.com/user-attachments/assets/190cbd21-5da5-4849-8d92-fd74025f59bb)
 
+3. **Displaying and Manipulating Files**:
+
+    ```bash
+     cat file
+    ```
+    ![cat](https://github.com/user-attachments/assets/76e55150-9268-491c-b6f5-53c07941c165)
+
+    ```bash
+     echo "text" > file
+    ```
+
+    ![echo >](https://github.com/user-attachments/assets/047544c3-baad-48c2-b0f4-74f1138c4fe8)
+
+    ```bash
+     echo "text" >> file
+    ```
+    ![echo >>](https://github.com/user-attachments/assets/5d91e298-31c9-4380-b88c-5a57dc2f18d4)
+
+    ```bash
+     ls -l | grep
+    ```
+    ![pipe](https://github.com/user-attachments/assets/d37a015a-5d4b-4192-bb56-f293869402fc)
+
+    ```bash
+     man command
+    ```
+    ![man](https://github.com/user-attachments/assets/74833197-4197-4e54-af6a-f2017786bc3e)
+    ![man res](https://github.com/user-attachments/assets/c18072e6-d961-4058-807e-6bfef117aef9)
+
+    ```bash
+     info command
+    ```
+    ![info](https://github.com/user-attachments/assets/8959145f-88ea-46f6-861c-9c8fe188fb86)
+    ![info res](https://github.com/user-attachments/assets/ca02a51f-3ef6-4371-9673-8a4e81fefa92)
+
 3. **Compiling Programs with `gcc`**:
    ![gcc compilation](path-to-your-image)
+  
 
 4. **Running Python Scripts (`python3`)**:
    ![python3 command](path-to-your-image)
