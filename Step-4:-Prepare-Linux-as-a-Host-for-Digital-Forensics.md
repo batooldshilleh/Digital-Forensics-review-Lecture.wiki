@@ -62,19 +62,6 @@ make
 sudo make install
 ```
 
-### Screenshots
-
-*Below are some screenshots demonstrating the installation process.*
-
-1. **Installing Packages:**
-   ![Installing Packages](path-to-your-image)
-
-2. **Downloading and Extracting `libewf`:**
-   ![Downloading and Extracting](path-to-your-image)
-
-3. **Running `configure`:**
-   ![Running configure](path-to-your-image)
-
 ### References
 
 - [libewf Source Archive](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/libewf/20140814-1/libewf_20140814.orig.tar.gz)
