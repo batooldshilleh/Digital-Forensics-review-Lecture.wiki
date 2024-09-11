@@ -54,21 +54,6 @@ In this step, you'll install and verify the versions of several programming lang
 
    This command displays the version of Ruby currently installed on your system.
 
-### Screenshots
-
-*Below are some screenshots demonstrating the installation and version checking process.*
-
-1. **Checking Perl Version:**
-   ![Perl Version](path-to-your-image)
-
-2. **Installing Python 3 and Checking Version:**
-   ![Python 3 Installation](path-to-your-image)
-   ![Python 3 Version](path-to-your-image)
-
-3. **Installing Ruby and Checking Version:**
-   ![Ruby Installation](path-to-your-image)
-   ![Ruby Version](path-to-your-image)
-
 ### References
 
 - [Perl Documentation](https://www.perl.org/)
