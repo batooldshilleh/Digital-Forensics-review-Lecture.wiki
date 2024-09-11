@@ -182,6 +182,32 @@ This step involves applying a variety of basic and advanced Linux commands, incl
     ```
     ![info](https://github.com/user-attachments/assets/8959145f-88ea-46f6-861c-9c8fe188fb86)
     ![info res](https://github.com/user-attachments/assets/ca02a51f-3ef6-4371-9673-8a4e81fefa92)
+4. **Compression and Extraction**
+  **Compression tar**
+    ```bash
+     tar czf file.tar file_name
+    ```
+ * czf are options for the command.
+
+   * c tells tar to create a new archive.
+   * z tells it to compress the archive with gzip.
+   * f indicates that the next part (file.tar) is the name of the archive file to create.
+
+    ![tar Compression](https://github.com/user-attachments/assets/210b9815-daf5-4941-8a9a-4ea176cd25c2)
+
+ **Extraction tar**
+
+    ```bash
+     tar xzf file.tar 
+    ```
+* xzf are options for the command:
+
+    * x tells tar to extract the contents of the archive.
+    * z tells it to decompress the archive using gzip.
+    * f indicates that the next part (file.tar) is the name of the archive file to extract.
+
+    ![tar Extraction](https://github.com/user-attachments/assets/530cbf05-21f0-48ca-baaa-5787f6fd6b19)
+
 
 3. **Compiling Programs with `gcc`**:
    ![gcc compilation](path-to-your-image)
