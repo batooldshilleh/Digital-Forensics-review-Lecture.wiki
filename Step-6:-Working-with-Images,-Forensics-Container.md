@@ -101,8 +101,6 @@ This step covers creating disk images from a source drive and working with foren
 ### References
 
 - [dd Documentation](https://man7.org/linux/man-pages/man1/dd.1.html)
-- [guymaker Documentation](https://github.com/guymager/guymager)
 - [dcfldd Documentation](https://sourceforge.net/projects/dcfldd/)
 - [dc3dd Documentation](https://dc3dd.sourceforge.io/)
-- [ewfverify Documentation](https://libewf.org/)
-- [ewfmount Documentation](https://libewf.org/)
+
