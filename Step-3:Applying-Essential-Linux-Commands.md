@@ -185,6 +185,7 @@ This step involves applying a variety of basic and advanced Linux commands, incl
 4. **Compression and Extraction**
 
   **Compression tar**
+
     ```bash
      tar czf file.tar file_name
     ```
@@ -221,7 +222,7 @@ This step involves applying a variety of basic and advanced Linux commands, incl
 
     ![tar Compression](https://github.com/user-attachments/assets/12b706bf-6e89-42ed-ac15-01b37c61e1d5)
 
- **Extraction tar**
+ **Extraction bz2**
 
     ```bash
      tar xjf file.bz2
