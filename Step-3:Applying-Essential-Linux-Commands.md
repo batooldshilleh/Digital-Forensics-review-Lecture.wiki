@@ -100,6 +100,45 @@ This step involves applying a variety of basic and advanced Linux commands, incl
    ```
    ![ls](https://github.com/user-attachments/assets/e9a8839f-4291-49d3-8c6b-02b065c7dcd9)
 
+   ```bash
+    ls -l
+   ```
+   ![ls -l](https://github.com/user-attachments/assets/0c5cd503-05a2-4f65-ab22-aca092594b0e)
+
+   ```bash
+    pwd
+   ```
+   ![pwd](https://github.com/user-attachments/assets/413c0548-5e69-4ce7-90a3-eea2d7ca6094)
+
+   ```bash
+    mkdir directory_name
+   ```
+   ![mkdir](https://github.com/user-attachments/assets/81bc4341-0580-4da4-b12a-3f0fff8001e4)
+
+   ```bash
+    cp -r directory1 directory2
+   ```
+   ![cp -r](https://github.com/user-attachments/assets/49c993a4-8cbb-48a9-ad9e-3eba3fe4290c)
+
+   ```bash
+    cp file1 file2
+   ```
+   ![cp](https://github.com/user-attachments/assets/6211742c-ed88-4d75-84ea-44d63bfbea98)
+
+   ```bash
+    mv file1 file2
+   ```
+   ![mv for rename](https://github.com/user-attachments/assets/6cc43dbf-2d3e-42ba-9e2b-1527cabf3f6c)
+
+   ```bash
+    rm file
+   ```
+   ![rm](https://github.com/user-attachments/assets/09782812-172d-482f-a983-01659e0290f1)
+
+   ```bash
+    rm -r directory
+   ```
+   ![rm -r](https://github.com/user-attachments/assets/4cf3b513-7af4-4c0c-8547-c13da505f095)
 
 2. **Editing Files with `nano`**:
    ![nano command](path-to-your-image)
