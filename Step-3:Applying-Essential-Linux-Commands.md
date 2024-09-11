@@ -61,10 +61,6 @@ This step involves applying a variety of basic and advanced Linux commands, incl
 - **`echo "I am file1" > file1`**: Write text into `file1`.
 - **`cat file1`**: Display the contents of `file1`.
 
-#### 8. **Programming Language Versions**
-- **`gcc --version`**: Check the version of GCC (GNU Compiler Collection) installed.
-- **`python3 -V`**: Check the installed version of Python 3.
-
 ***
 
 ### Screenshots
