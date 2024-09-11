@@ -183,6 +183,7 @@ This step involves applying a variety of basic and advanced Linux commands, incl
     ![info](https://github.com/user-attachments/assets/8959145f-88ea-46f6-861c-9c8fe188fb86)
     ![info res](https://github.com/user-attachments/assets/ca02a51f-3ef6-4371-9673-8a4e81fefa92)
 4. **Compression and Extraction**
+
   **Compression tar**
     ```bash
      tar czf file.tar file_name
@@ -207,6 +208,30 @@ This step involves applying a variety of basic and advanced Linux commands, incl
     * f indicates that the next part (file.tar) is the name of the archive file to extract.
 
     ![tar Extraction](https://github.com/user-attachments/assets/530cbf05-21f0-48ca-baaa-5787f6fd6b19)
+
+  **Compression bz2**
+    ```bash
+     tar cjf file.bz2 file_name
+    ```
+ * cjf are options for the command.
+
+   * c tells tar to create a new archive.
+   * j tells it to compress the archive using bzip2.
+   * f indicates that the next part (file.tar) is the name of the archive file to create.
+
+    ![tar Compression](https://github.com/user-attachments/assets/12b706bf-6e89-42ed-ac15-01b37c61e1d5)
+
+ **Extraction tar**
+
+    ```bash
+     tar xjf file.bz2
+    ```
+* xjf are options for the command:
+
+    * x tells tar to extract the contents of the archive.
+    * j tells it to compress the archive using bzip2.
+    * f indicates that the next part (file.tar) is the name of the archive file to extract.
+    ![tar Extraction](https://github.com/user-attachments/assets/6fd1da93-f3c4-4354-bcc1-8ef55275a7af)
 
 
 3. **Compiling Programs with `gcc`**:
