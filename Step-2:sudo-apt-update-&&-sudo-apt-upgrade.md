@@ -19,15 +19,11 @@ Regularly updating and upgrading your system ensures:
    ```bash
    sudo apt update
    ```
-   Example screenshot of the command in action:
-   ![apt update](path-to-your-image)
 
 2. Once the update is complete, run the following command to upgrade the system:
    ```bash
    sudo apt upgrade
-   ```
-   Example screenshot of the upgrade process:
-   ![apt upgrade](path-to-your-image)
+   ``
 
 3. During the upgrade process, you might be prompted to confirm the changes. Type `Y` to confirm.
 
